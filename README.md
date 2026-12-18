@@ -4,7 +4,7 @@ A one-command data-quality check for Arabic survey exports (CSV or XLSX).
 
 Arabic survey files arrive with the same problems every time: the same city written four ways, phone numbers one digit short, duplicate submissions, dates from last month, and a column nobody filled at all. This tool reads the export, finds those problems, and writes a report that a field manager or a client can act on before anyone runs an analysis.
 
-![Data quality report](docs/report.png)
+Open `reports/demo_report.html` in a browser to see the report as a standalone RTL page, or read `reports/demo_report.md` here on GitHub.
 
 ## What it checks
 
