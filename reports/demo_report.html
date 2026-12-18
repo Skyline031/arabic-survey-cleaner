@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>تقرير جودة البيانات · data/demo_survey_messy.csv</title>
+<style>
+:root { --ink:#12161c; --muted:#5d6874; --line:#e3e7ec; --bg:#f4f6f8;
+        --high:#c0392b; --medium:#b7791f; --low:#2f6f4f; --accent:#1f4e79; }
+* { box-sizing: border-box; }
+body { margin:0; padding:36px 28px 44px; background:var(--bg); color:var(--ink);
+       font-family:"Noto Sans Arabic","Noto Sans Arabic UI","Segoe UI",Tahoma,sans-serif;
+       direction:rtl; line-height:1.65; }
+.page { max-width:1000px; margin:0 auto; background:#fff; border:1px solid var(--line);
+        border-radius:16px; padding:34px 38px 30px; box-shadow:0 10px 30px rgba(16,24,40,.06); }
+.top { display:flex; justify-content:space-between; align-items:flex-start; gap:24px;
+       border-bottom:2px solid var(--ink); padding-bottom:16px; }
+h1 { font-size:26px; margin:0 0 2px; letter-spacing:-.2px; }
+.sub { color:var(--muted); font-size:13px; font-weight:600; letter-spacing:.4px; }
+.score { text-align:center; min-width:132px; }
+.score b { display:block; font-size:40px; line-height:1; color:var(--accent); }
+.score span { font-size:11px; color:var(--muted); letter-spacing:.6px; text-transform:uppercase; }
+.verdict { margin-top:6px; font-size:12px; color:var(--muted); }
+.meta { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 4px; }
+.chip { background:#f2f5f8; border:1px solid var(--line); border-radius:999px;
+        padding:5px 12px; font-size:12px; color:#33404d; }
+.chip b { color:var(--ink); }
+h2 { font-size:15px; margin:26px 0 8px; padding-top:14px; border-top:1px solid var(--line); }
+h2 em { color:var(--muted); font-style:normal; font-weight:600; font-size:12px; }
+p.lead { margin:0 0 10px; font-size:13.5px; }
+.en { color:var(--muted); font-size:11.5px; direction:ltr; text-align:right; margin:0 0 10px; }
+table { width:100%; border-collapse:collapse; font-size:12.5px; margin-bottom:6px; }
+th { text-align:right; font-weight:700; color:#33404d; background:#f7f9fb;
+     border-bottom:1px solid var(--line); padding:7px 10px; font-size:11.5px; }
+td { padding:6px 10px; border-bottom:1px solid #eef1f4; vertical-align:top; }
+tr:last-child td { border-bottom:none; }
+.dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-inline-end:6px; }
+.high .dot { background:var(--high); } .medium .dot { background:var(--medium); }
+.low .dot { background:var(--low); }
+.fix { font-size:12.5px; background:#f8fafc; border-right:3px solid var(--accent);
+       padding:8px 12px; border-radius:6px; margin:8px 0 4px; }
+.note { font-size:12px; color:#33404d; background:#fffaf0; border:1px solid #f0e2c8;
+        border-radius:6px; padding:7px 11px; margin:6px 0; }
+footer { margin-top:26px; padding-top:12px; border-top:1px solid var(--line);
+         color:var(--muted); font-size:11px; display:flex; justify-content:space-between; }
+</style></head>
+<body><div class="page">
+<div class="top">
+  <div>
+    <h1>تقرير جودة البيانات</h1>
+    <div class="sub">DATA QUALITY REPORT · ARABIC SURVEY CLEANER</div>
+  </div>
+  <div class="score">
+    <b>58</b><span>من 100 / score</span>
+    <div class="verdict">الملف محتاج مراجعة من الفريق قبل أي تحليل</div>
+  </div>
+</div>
+<div class="meta">
+  <div class="chip">الملف <b>data/demo_survey_messy.csv</b></div>
+  <div class="chip">الصفوف <b>129</b></div>
+  <div class="chip">الأعمدة <b>10</b></div>
+  <div class="chip">العمل الميداني <b dir="ltr">2026-01-10 → 2026-02-10</b></div>
+  <div class="chip">إجمالي الملاحظات <b>68</b></div>
+</div>
+<h2>الخلاصة <em>· Summary</em></h2>
+<table><thead><tr><th>#</th><th>الفحص</th><th>العدد</th><th>الخطورة</th></tr></thead>
+<tbody><tr class="high"><td>1</td><td>أعمدة فارغة أو شبه فارغة</td><td class="high"><span class="dot"></span>1</td><td>خطر</td></tr><tr class="high"><td>2</td><td>سجلات مكررة</td><td class="high"><span class="dot"></span>14</td><td>خطر</td></tr><tr class="high"><td>3</td><td>أرقام هواتف غير صحيحة</td><td class="high"><span class="dot"></span>7</td><td>خطر</td></tr><tr class="medium"><td>4</td><td>تهجئة أو صيغة قيم غير متسقة</td><td class="medium"><span class="dot"></span>24</td><td>متوسط</td></tr><tr class="high"><td>5</td><td>تواريخ غير مقروءة أو خارج فترة العمل الميداني</td><td class="high"><span class="dot"></span>7</td><td>خطر</td></tr><tr class="low"><td>6</td><td>مسافات زايدة وحروف مخفية</td><td class="low"><span class="dot"></span>15</td><td>بسيط</td></tr></tbody></table>
+<h2>1. أعمدة فارغة أو شبه فارغة <em>· Empty and near-empty columns</em></h2><p class="lead">1 عمود فارغ بالكامل</p><p class="en">1 completely empty column(s), 0 over 90% blank</p><table><thead><tr><th>العمود / Column</th><th>خلايا فاضية / Blank</th><th>النسبة / Share</th></tr></thead><tbody><tr><td>q9_extra</td><td>129</td><td>فارغ بالكامل</td></tr></tbody></table><div class="fix">احذف الأعمدة الفارغة من ملف التحليل، أو راجعها مع الفريق لو المفروض كانت تتسجل.</div><h2>2. سجلات مكررة <em>· Duplicate records</em></h2><p class="lead">6 صف مكرر بالكامل و8 رقم استمارة متكرر</p><p class="en">6 fully duplicated row(s), 8 repeated respondent ID(s)</p><table><thead><tr><th>الصف / Row</th><th>ملاحظة / Note</th></tr></thead><tbody><tr><td>122</td><td>نسخة من الصف 7</td></tr><tr><td>123</td><td>نسخة من الصف 19</td></tr><tr><td>124</td><td>نسخة من الصف 35</td></tr><tr><td>125</td><td>نسخة من الصف 50</td></tr><tr><td>126</td><td>نسخة من الصف 62</td></tr><tr><td>127</td><td>نسخة من الصف 74</td></tr><tr><td>RS-1004</td><td>رقم استمارة مكرر في الصفوف 5, 128</td></tr><tr><td>RS-1006</td><td>رقم استمارة مكرر في الصفوف 7, 122</td></tr><tr><td>RS-1010</td><td>رقم استمارة مكرر في الصفوف 11, 129</td></tr><tr><td>RS-1018</td><td>رقم استمارة مكرر في الصفوف 19, 123</td></tr><tr><td>RS-1021</td><td>رقم استمارة مكرر في الصفوف 22, 130</td></tr><tr><td>RS-1034</td><td>رقم استمارة مكرر في الصفوف 35, 124</td></tr><tr><td>RS-1049</td><td>رقم استمارة مكرر في الصفوف 50, 125</td></tr><tr><td>RS-1061</td><td>رقم استمارة مكرر في الصفوف 62, 126</td></tr></tbody></table><div class="fix">احتفظ بأول نسخة من كل صف مكرر، وراجع رقم الاستمارة المتكرر لأنه غالبًا تسجيل مزدوج لنفس الشخص.</div><h2>3. أرقام هواتف غير صحيحة <em>· Malformed phone numbers</em></h2><p class="lead">7 رقم محتاج تصحيح من إجمالي 129 رقم</p><p class="en">7 number(s) need fixing out of 129</p><table><thead><tr><th>العمود / Column</th><th>الصف / Row</th><th>الرقم / Value</th><th>المشكلة / Problem</th></tr></thead><tbody><tr><td>phone</td><td>5</td><td>0101234567</td><td>ناقص أرقام (10)</td></tr><tr><td>phone</td><td>10</td><td>0101-234-567</td><td>ناقص أرقام (10)</td></tr><tr><td>phone</td><td>14</td><td>abc01012345678</td><td>فيه حروف أو رموز</td></tr><tr><td>phone</td><td>22</td><td>2010012345678</td><td>زيادة أرقام (13)</td></tr><tr><td>phone</td><td>27</td><td>01312345678</td><td>بادئة غير معروفة</td></tr><tr><td>phone</td><td>32</td><td>0112345678</td><td>ناقص أرقام (10)</td></tr><tr><td>phone</td><td>47</td><td>0155555555</td><td>ناقص أرقام (10)</td></tr></tbody></table><div class="note">و2 رقم سليم بس مكتوب بصيغة مختلفة (مسافات أو +20) واتظبط تلقائيًا.</div><div class="fix">الرقم المصري الصحيح 11 رقم ويبدأ بـ 010 أو 011 أو 012 أو 015. الأرقام الناقصة اتصالتها هتضيع في المتابعة.</div><h2>4. تهجئة أو صيغة قيم غير متسقة <em>· Inconsistent spellings and value formats</em></h2><p class="lead">24 إجابة مكتوبة بشكل مختلف عن باقي الفئة في 7 مجموعة</p><p class="en">24 answer(s) spelled differently from the rest, across 7 group(s)</p><table><thead><tr><th>العمود / Column</th><th>الصيغ الموجودة / Variants (count)</th><th>المقترح / Canonical</th></tr></thead><tbody><tr><td>gender</td><td>ذكر (65) · ذكـر (4)</td><td>ذكر</td></tr><tr><td>gender</td><td>أنثى (54) · أنثي (5) · انثي (1)</td><td>أنثى</td></tr><tr><td>city</td><td>الجيزة (32) · الجيزه (2)</td><td>الجيزة</td></tr><tr><td>city</td><td>القاهرة (22) · القاهره (3)</td><td>القاهرة</td></tr><tr><td>city</td><td>المنصورة (28) · المنصوره (7)</td><td>المنصورة</td></tr><tr><td>age</td><td>34 (3) · ٣٤ (1)</td><td>34</td></tr><tr><td>q1_overall</td><td>4 (17) · ٤ (1)</td><td>4</td></tr></tbody></table><div class="fix">وحّد كل مجموعة على الشكل الأكثر تكرارًا قبل أي تحليل، وإلا نفس الإجابة هتتقسم على خانتين.</div><h2>5. تواريخ غير مقروءة أو خارج فترة العمل الميداني <em>· Unreadable or out-of-window dates</em></h2><p class="lead">3 تاريخ مش مقروء و4 تاريخ خارج الفترة (2026-01-10 → 2026-02-10)</p><p class="en">3 unreadable date(s), 4 outside the window (2026-01-10 → 2026-02-10)</p><table><thead><tr><th>العمود / Column</th><th>الصف / Row</th><th>القيمة / Value</th><th>المشكلة / Problem</th></tr></thead><tbody><tr><td>submitted_at</td><td>13</td><td>2026/13/45</td></tr><tr><td>submitted_at</td><td>35</td><td>32/01/2026</td></tr><tr><td>submitted_at</td><td>124</td><td>32/01/2026</td></tr><tr><td>submitted_at</td><td>4</td><td>2025-12-28</td><td>قبل بداية العمل الميداني</td></tr><tr><td>submitted_at</td><td>9</td><td>2026-03-02</td><td>بعد نهاية العمل الميداني</td></tr><tr><td>submitted_at</td><td>46</td><td>2026-02-15</td><td>بعد نهاية العمل الميداني</td></tr><tr><td>submitted_at</td><td>59</td><td>2026-01-05</td><td>قبل بداية العمل الميداني</td></tr></tbody></table><div class="fix">التواريخ خارج الفترة غالبًا خطأ إدخال (يوم/شهر معكوس). راجعها مع الفريق قبل ما تشيلها.</div><h2>6. مسافات زايدة وحروف مخفية <em>· Stray spaces and hidden characters</em></h2><p class="lead">15 خلية فيها مسافات أو تطويل</p><p class="en">15 cell(s) with padding, double spaces or tatweel</p><table><thead><tr><th>العمود / Column</th><th>خلايا / Cells</th></tr></thead><tbody><tr><td>full_name</td><td>2</td></tr><tr><td>phone</td><td>1</td></tr><tr><td>gender</td><td>10</td></tr><tr><td>city</td><td>1</td></tr><tr><td>q1_overall</td><td>1</td></tr></tbody></table><div class="fix">التنظيف التلقائي بيشيلها، بس سيبها في حسبانك لو بتقارن نصوص.</div>
+<footer><span>تقرير آلي من arabic-survey-cleaner</span><span dir="ltr">2026-12-18 03:43</span></footer>
+</div></body></html>
